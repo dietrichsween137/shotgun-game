@@ -7,6 +7,7 @@
 #include "godot_cpp/variant/utility_functions.hpp"
 #include "godot_cpp/classes/viewport.hpp"
 #include "godot_cpp/variant/vector2.hpp"
+#include <vector>
 
 using namespace godot;
 
@@ -80,7 +81,7 @@ void PStateIdle::handle_input(const Ref<InputEvent> &event) {
 void PStateIdle::physics_update(double delta) {
 	static Input* input = Input::get_singleton();
 
-	if (animation_player->get_current_animation() == "idle") {
+	if (animation_player->get_current_animation() == String("idle")) {
 		animation_player->set_speed_scale(1.0);
 	}
 
@@ -276,7 +277,7 @@ void PStateJumpCrest::physics_update(double delta) {
 	velocity.y += player->get_gravity() * delta;
 	velocity.y = Math::min((double) velocity.y, player->get_terminal_velocity());
 
-	if (animation_player->get_current_animation() != "jump_crest" &&
+	if (animation_player->get_current_animation() != String("jump_crest") &&
 		velocity.y >= 0) {
 		animation_player->play("jump_crest");
 		player->distance_fallen = 0;
@@ -382,7 +383,7 @@ void PStateJumpFall::physics_update(double delta) {
 	velocity.y += player->get_gravity() * delta;
 	velocity.y = Math::min((double) velocity.y, player->get_terminal_velocity());
 
-	if (animation_player->get_current_animation() != "jump_fall_stretch" &&
+	if (animation_player->get_current_animation() != String("jump_fall_stretch") &&
 		velocity.y >= player->get_terminal_velocity()) {
 
 		animation_player->queue("jump_fall_stretch");
