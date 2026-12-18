@@ -1,8 +1,8 @@
 [gd_resource type="CanvasTexture" format=3 uid="uid://b12k0klpeja5n"]
 
-[ext_resource type="Texture2D" uid="uid://bovbdkyxn0n34" path="res://aseprite/characters/simple.png" id="1_hhctg"]
-[ext_resource type="Texture2D" uid="uid://cqeeuisr7m5sd" path="res://aseprite/characters/normal.png" id="2_imyy8"]
-[ext_resource type="Texture2D" uid="uid://b24v5da0sailw" path="res://aseprite/characters/specular.png" id="3_x5eye"]
+[ext_resource type="Texture2D" uid="uid://cavxjgajd4m8h" path="res://aseprite/characters/simple.png" id="1_hhctg"]
+[ext_resource type="Texture2D" uid="uid://bln8pnyeftajo" path="res://aseprite/characters/normal.png" id="2_imyy8"]
+[ext_resource type="Texture2D" uid="uid://cbfp4g64puhqm" path="res://aseprite/characters/specular.png" id="3_x5eye"]
 
 [resource]
 diffuse_texture = ExtResource("1_hhctg")
