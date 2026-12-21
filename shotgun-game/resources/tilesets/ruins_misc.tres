@@ -1,0 +1,9 @@
+[gd_resource type="TileSet" format=3 uid="uid://cmgdv55mojsq6"]
+
+[ext_resource type="PackedScene" uid="uid://17tl8dqlqwgj" path="res://scenes/environments/ruins/back_wall_torch.tscn" id="1_vc70c"]
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_uyqis"]
+scenes/1/scene = ExtResource("1_vc70c")
+
+[resource]
+sources/2 = SubResource("TileSetScenesCollectionSource_uyqis")
