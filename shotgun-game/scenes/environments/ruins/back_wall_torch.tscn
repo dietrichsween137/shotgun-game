@@ -78,5 +78,7 @@ libraries/ = SubResource("AnimationLibrary_s0hx8")
 position = Vector2(0, -5)
 color = Color(1, 0.69131374, 0.47950423, 1)
 energy = 5.0
+range_item_cull_mask = 7
+shadow_enabled = true
 texture = SubResource("GradientTexture2D_5n4a6")
 height = 5.0
