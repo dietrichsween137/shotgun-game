@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cjjymlnxjynem" path="res://scenes/characters/player.tscn" id="4_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://dsg1b0oleudso" path="res://scenes/misc/camera.tscn" id="5_tbgi4"]
 
-[node name="main" type="Node2D" unique_id=465265673]
+[node name="main" type="Node" unique_id=901129382]
 
 [node name="Background_Layer" type="CanvasLayer" parent="." unique_id=1953987551]
 layer = -1
